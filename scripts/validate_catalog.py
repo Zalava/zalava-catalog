@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog.yaml"
-OFFICIAL = frozenset(("brave-search", "channel-telegram", "docker", "filesystem", "home-assistant", "mcp-bridge", "playwright-browser", "shopping-list", "tasks", "tika", "time", "web-fetch"))
+OFFICIAL = frozenset(("brave-search", "channel-telegram", "docker", "filesystem", "home-assistant", "mcp-bridge", "playwright-browser", "shopping-list", "speech-asr-openai", "speech-tts-openai", "tasks", "tika", "time", "web-fetch"))
 
 
 def parse():

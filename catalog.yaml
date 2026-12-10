@@ -63,6 +63,20 @@
       "releaseIndexPath": "releases/index.yaml"
     },
     {
+      "moduleId": "zalava-module-speech-asr-openai",
+      "displayName": "OpenAI-Compatible Speech Recognition",
+      "description": "Bounded speech-to-text recognition targeting OpenAI-compatible /v1/audio/transcriptions endpoints (OpenAI Cloud or local Speaches).",
+      "repository": "https://github.com/Zalava/zalava-module-speech-asr-openai",
+      "releaseIndexPath": "releases/index.yaml"
+    },
+    {
+      "moduleId": "zalava-module-speech-tts-openai",
+      "displayName": "OpenAI-Compatible Speech Synthesis",
+      "description": "Bounded streaming text-to-speech synthesis targeting OpenAI-compatible /v1/audio/speech endpoints (OpenAI Cloud or local Speaches).",
+      "repository": "https://github.com/Zalava/zalava-module-speech-tts-openai",
+      "releaseIndexPath": "releases/index.yaml"
+    },
+    {
       "moduleId": "zalava-module-tasks",
       "displayName": "Tasks",
       "description": "Create and schedule host-owned tasks and jobs, including recurring schedules.",
