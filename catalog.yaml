@@ -98,6 +98,13 @@
       "releaseIndexPath": "releases/index.yaml"
     },
     {
+      "moduleId": "zalava-module-voice-client-linux",
+      "displayName": "Linux Voice",
+      "description": "Configure a room voice endpoint for the manually installed Linux voice client.",
+      "repository": "https://github.com/Zalava/zalava-module-voice-client-linux",
+      "releaseIndexPath": "releases/index.yaml"
+    },
+    {
       "moduleId": "zalava-module-web-fetch",
       "displayName": "Web Fetch",
       "description": "Bounded HTTP(S) fetch and deterministic text extraction.",
